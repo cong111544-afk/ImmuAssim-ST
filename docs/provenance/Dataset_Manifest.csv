@@ -1,0 +1,8 @@
+sample,series,condition,slide,capture_area,spots,directed_ring1_edges,role,specimen
+GSM7437221,GSE233814,Control,V11A20-380,C1,2417,14018,development (LOSO fold 1),"male C57BL/6, 3 months; animal ID not in GEO"
+GSM7437222,GSE233814,pMCAO day 1,V10M09-040,B1,2587,14786,development (LOSO fold 2),same
+GSM7437223,GSE233814,pMCAO day 3,V10M09-040,D1,2573,14806,development (LOSO fold 3),same
+GSM7437224,GSE233814,pMCAO day 7,V10M09-040,C1,2596,15022,development (LOSO fold 4),same
+GSM7437225,GSE233814,pMCAO day 7,V11A20-380,D1,1926,11092,same-study hold-out (frozen; not external),same; whether a different animal from GSM7437224 is not recorded
+GSM8941356,GSE295060,"30-min tMCAO day 1, wild type",not reported,not reported,2846,16610,"independent study, primary (frozen)",ischemic hemisphere
+GSM8941355,GSE295060,"30-min tMCAO day 1, Ppm1d-/-",not reported,not reported,2842,16576,"independent study, secondary (frozen); 1 isolated spot",ischemic hemisphere
